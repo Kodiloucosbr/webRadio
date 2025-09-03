@@ -1,0 +1,268 @@
+#EXTM3U
+
+#EXTINF:-1, Banda B FM
+#EXTGENRE: Brasil
+https://play.wisestream.io/bandab
+
+#EXTINF:-1, Jovem Pan FM
+#EXTGENRE: Brasil
+https://play.wisestream.io/pannewscuritiba
+
+#EXTINF:-1, Gospel FM
+#EXTGENRE: Brasil
+https://www.appradio.app:8161/live
+
+#EXTINF:-1, Radio Brasil FM
+#EXTGENRE: Brasil
+https://servidor37-5.brlogic.com:8830/live
+
+#EXTINF:-1, Antena 1 FM
+#EXTGENRE: Brasil
+https://radioip.rtp.pt/liveradio/antena180a/playlist.m3u8
+
+#EXTINF:-1, RFM Lisboa FM
+#EXTGENRE: Brasil
+https://22673.live.streamtheworld.com/RFM.mp3
+
+#EXTINF:-1, Sertanejo FM
+#EXTGENRE: Brasil
+https://stream.zeno.fm/qcwuy1y3tm0uv
+
+#EXTINF:-1, IBIZA
+#EXTGENRE: Eletronic
+https://stream.aiir.com/ilduibssvzbtv
+
+#EXTINF:-1, Toca Tudo Mundial
+#EXTGENRE: Brasil
+https://servidor34.brlogic.com:8210/live
+
+#EXTINF:-1, Rock FM
+#EXTGENRE: Brasil
+https://rockfm-cope.flumotion.com/playlist.m3u8
+
+#EXTINF:-1, Estudio Kaza FM
+#EXTGENRE: Brasil
+https://stm.kazafm.com.br/Live
+
+#EXTINF:-1, Estudio Kaza flashback
+#EXTGENRE: Brasil
+https://flashback.kazafm.com.br/flashback
+
+#EXTINF:-1, Estudio Kaza Sertanejo
+#EXTGENRE: Brasil
+https://sertanejo.kazafm.com.br/sertanejo
+
+#EXTINF:-1, Estudio Kaza Louvores
+#EXTGENRE: Brasil
+https://louvor.kazafm.com.br/Louvores
+
+#EXTINF:-1, Estudio Kaza Pagode
+#EXTGENRE: Brasil
+https://pagode.kazafm.com.br/pagode
+
+#EXTINF:-1, 313.FM Detroit
+#EXTGENRE: electronic
+http://icecast.ofdoom.com:8000/burst.mp3
+
+
+#EXTINF:-1,9128.live
+#EXTGENRE: ambient, drone, field recordings, experimental, etc
+http://streams.radio.co:80/s0aa1e6f4a/listen
+
+#EXTINF:-1, A.M. ambient
+#EXTGENRE: bright and positive ambient music
+http://radio.stereoscenic.com/ama-h
+
+
+#EXTINF:-1, EDM RADIO | AH.FM
+http://nl.ah.fm:8000/live
+
+#EXTINF:-1,Ambient Sleeping Pill
+#EXTGENRE: ambient
+http://radio.stereoscenic.com/asp-h
+
+#EXTINF:-1, Bad Radio
+#EXTGENRE: phonk and trap
+https://s2.radio.co/s2b2b68744/listen
+
+#EXTINF:-1, BBC - Radio 1
+#EXTGENRE: youth contemporary
+http://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d96000.norewind.m3u8
+
+#EXTINF:-1, BBC - Radio 1Xtra
+http://as-hls-ww-live.akamaized.net/pool_92079267/live/ww/bbc_1xtra/bbc_1xtra.isml/bbc_1xtra-audio%3d96000.norewind.m3u8
+
+#EXTINF:-1, BBC - Radio 1Dance
+http://as-hls-ww-live.akamaized.net/pool_62063831/live/ww/bbc_radio_one_dance/bbc_radio_one_dance.isml/bbc_radio_one_dance-audio%3d96000.norewind.m3u8
+
+#EXTINF:-1, BBC - Radio 2
+#EXTGENRE: adult contemporary
+http://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio%3d96000.norewind.m3u8
+
+#EXTINF:-1, BBC - Radio 6 Music
+#EXTGENRE: alternative
+http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d96000.norewind.m3u8
+
+#EXTINF:-1, BBC World Service
+#EXTGENRE: international news and current affairs
+http://stream.live.vc.bbcmedia.co.uk/bbc_world_service
+
+#EXTINF:-1, Echoes of Bluemars, Cryosleep
+#EXTGENRE: ambient
+http://50.116.12.253:8000/cryosleep
+
+#EXTINF:-1, Echoes of Bluemars, Voices from Within
+#EXTGENRE: ambient
+http://50.116.12.253:8000/voicesfromwithin
+
+#EXTINF:-1, Echoes of Bluemars
+#EXTGENRE: ambient
+http://50.116.12.253:8000/bluemars
+
+#EXTINF:-1, Cashmere Radio
+#EXTGENRE: experimental
+https://cashmereradio.out.airtime.pro/cashmereradio_b
+
+#EXTINF:-1, Dandelion Radio
+http://stream.dandelionradio.com:9414/stream
+
+#EXTINF:-1, Dark Ambient Radio
+#EXTGENRE: electronic dark ambient
+http://s3.viastreaming.net:8835/
+
+#EXTINF:-1, Dial Radio
+https://cast.dialradio.live/stream.opus
+
+#EXTINF:-1, Dial Radio
+#EXTGENRE: electronic dark ambient
+https://cast.dialradio.live/stream.aac
+
+#EXTINF:-1, Dial Radio
+#EXTGENRE: electronic dark ambient
+https://cast.dialradio.live/stream.mp3
+
+#EXTINF:-1, Dogglounge
+#EXTGENRE: deep house
+http://dogglounge.com:8000
+
+#EXTINF:-1, Dub lab
+#EXTGENRE: ambient
+https://dublab.out.airtime.pro/dublab_a
+
+#EXTINF:-1,FIP
+http://direct.fipradio.fr/live/fip-midfi.mp3
+
+#EXTINF:-1,FIP Rock
+http://direct.fipradio.fr/live/fip-webradio1.mp3
+
+#EXTINF:-1,FIP Jazz
+http://direct.fipradio.fr/live/fip-webradio2.mp3
+
+#EXTINF:-1,FIP Groove
+http://direct.fipradio.fr/live/fip-webradio3.mp3
+
+#EXTINF:-1,FIP Monde
+http://direct.fipradio.fr/live/fip-webradio4.mp3
+
+#EXTINF:-1,FIP Tout FIP
+http://direct.fipradio.fr/live/fip-webradio5.mp3
+
+#EXTINF:-1,FIP Disquaire
+http://direct.fipradio.fr/live/fip-webradio6.mp3
+
+#EXTINF:-1,Radio Perfecto
+http://radioperfecto.net-radio.fr/perfecto.mp3
+
+#EXTINF:-1,France Culture
+http://direct.franceculture.fr/live/franceculture-midfi.mp3
+
+#EXTINF:-1,France Inter
+http://direct.franceinter.fr/live/franceinter-midfi.mp3
+
+#EXTINF:-1,France Musique
+http://direct.francemusique.fr/live/francemusique-midfi.mp3
+
+#EXTINF:-1,France Info
+https://stream.radiofrance.fr/franceinfo/franceinfo_hifi.m3u8
+
+#EXTINF:-1, Frisky Chill
+#EXTGENRE: electronic
+https://chill.friskyradio.com
+
+#EXTINF:-1, Frisky Deep
+#EXTGENRE: electronic
+https://deep.friskyradio.com
+
+#EXTINF:-1, Frisky
+#EXTGENRE: electronic
+https://stream.friskyradio.com
+
+#EXTINF:-1, Hirschmilch Chillout
+#EXTGENRE: electronic
+https://hirschmilch.de:7501/chillout.mp3
+
+
+#EXTINF:-1, Hirschmilch Electronic
+#EXTGENRE: electronic
+https://hirschmilch.de:7501/electronic.mp3
+
+
+#EXTINF:-1, Hirschmilch Organic-House
+#EXTGENRE: electronic
+https://hirschmilch.de:7501/organic-house.mp3
+
+
+#EXTINF:-1, Hirschmilch Prog-House
+#EXTGENRE: electronic
+https://hirschmilch.de:7501/prog-house.mp3
+
+
+#EXTINF:-1, Hirschmilch Progressive
+#EXTGENRE: electronic
+https://hirschmilch.de:7501/progressive.mp3
+
+
+#EXTINF:-1, Hirschmilch Psytrance
+#EXTGENRE: electronic
+https://hirschmilch.de:7501/psytrance.mp3
+
+
+#EXTINF:-1, Hirschmilch Techno
+#EXTGENRE: electronic
+https://hirschmilch.de:7501/techno.mp3
+
+#EXTINF:-1, KAFM Western Colorado Public Radio
+https://audio-edge-2a8hd.sfo.he.radiomast.io/10822f41-b0b3-4430-809f-9c22cf5c990f
+
+#EXTINF:-1, KAFM Western Colorado Public Radio
+http://peridot.streamguys.com:5280/kafm
+
+#EXTINF:-1, KEXP Seattle Public Radio
+http://live-mp3-128.kexp.org
+
+#EXTINF:-1, NASA Third Rock Radio
+http://rfcm.streamguys1.com/thirdrock-icy
+
+#EXTINF:-1, Nectarine
+#EXTGENRE: demoscene
+http://nectarine.ers35.net:8000/necta192.mp3
+
+#EXTINF:-1, Newtown Radio
+https://streaming.radio.co/s0d090ee43/listen
+
+#EXTINF:-1, NTS 1 London
+http://stream-relay-geo.ntslive.net/stream
+
+#EXTINF:-1, Radio Caroline
+http://78.129.202.10:8030/
+
+#EXTINF:-1, Radio Paradise - Global
+http://stream.radioparadise.com/global-192
+
+#EXTINF:-1, Sleepscapes Rain
+https://stream.willstare.com:8850/
+
+#EXTINF:-1, SomaFM - Deep Space One
+#EXTGENRE: deep ambient electronic, experimental and space music
+http://ice2.somafm.com/deepspaceone-128-aac
+
