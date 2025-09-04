@@ -1,153 +1,181 @@
 #EXTM3U
 
+#EXTINF:-1, Hunter FM Sertanejo 
+https://live.hunter.fm/sertanejo_normal
+
+#EXTINF:-1, Hunter FM Pop
+https://live.hunter.fm/pop_normal
+
+#EXTINF:-1, Hunter FM Pagode
+https://live.hunter.fm/pagode_normal
+
+#EXTINF:-1, Hunter FM Rock
+https://live.hunter.fm/rock_normal
+
+#EXTINF:-1, Hunter FM Master
+https://live.hunter.fm/master_normal
+
+#EXTINF:-1, Hunter FM MPB
+https://live.hunter.fm/mpb_normal
+
+#EXTINF:-1, Hunter FM Gospel
+https://live.hunter.fm/gospel_normal
+
+#EXTINF:-1, Hunter FM  Hits Brasil 
+https://live.hunter.fm/hitsbrasil_normal
+
+#EXTINF:-1, Hunter FM Pop2K
+https://live.hunter.fm/pop2k_normal
+
+#EXTINF:-1, Hunter FM Moda Sertaneja
+https://live.hunter.fm/modasertaneja_normal
+
+#EXTINF:-1, Hunter FM Anos 80
+https://live.hunter.fm/80s_normal
+
+#EXTINF:-1, Hunter FM K-Pop
+https://live.hunter.fm/kpop_normal
+
+#EXTINF:-1, Hunter FM Pizadinha
+https://live.hunter.fm/pisadinha_normal
+
+#EXTINF:-1, Hunter FM Lo-Fi
+https://live.hunter.fm/lofi_normal
+
+#EXTINF:-1, Hunter FM Tropical 
+https://live.hunter.fm/tropical_normal
+
 #EXTINF:-1, Banda B FM
-#EXTGENRE: Brasil
 https://play.wisestream.io/bandab
 
 #EXTINF:-1, Jovem Pan FM
-#EXTGENRE: Brasil
 https://play.wisestream.io/pannewscuritiba
 
 #EXTINF:-1, Gospel FM
-#EXTGENRE: Brasil
 https://www.appradio.app:8161/live
 
 #EXTINF:-1, Radio Brasil FM
-#EXTGENRE: Brasil
 https://servidor37-5.brlogic.com:8830/live
 
 #EXTINF:-1, Antena 1 FM
-#EXTGENRE: Brasil
-https://radioip.rtp.pt/liveradio/antena180a/playlist.m3u8
+https://a1rj.streams.com.br/stream
+
+#EXTINF:-1, Caiuá FM 103.5
+https://live1.livemus.com.br:27166/stream
+
+#EXTINF:-1, Rádio Massa FM
+https://stm01.virtualcast.com.br:8118/live
+
+#EXTINF:-1, Rádio Evangelizar
+https://8241.brasilstream.com.br/stream?origem=site
+
+#EXTINF:-1, Rádio Ouro Verde
+https://servidor18.brlogic.com:7484/live
+
+#EXTINF:-1, Mundo Livre FM
+https://rrdns-continental.webnow.com.br/mundolivre.aac
+
+#EXTINF:-1, 91 Rock FM
+https://servidor40.brlogic.com:8044/live?
+
+#EXTINF:-1, Rádio JBFM
+https://24443.live.streamtheworld.com/JBFMAAC.aac
+
+#EXTINF:-1, FM O Dia
+https://streaming.livespanel.com:20000/live
+
+#EXTINF:-1, Rádio Cidade
+https://26493.live.streamtheworld.com/RADIOCIDADEAAC.aac
+
+#EXTINF:-1, Rádio Globo
+https://26683.live.streamtheworld.com/RADIO_GLOBO_RJAAC.aac
+
+#EXTINF:-1, Rádio T FM 99.1
+https://s1.mediacp.com.br:8008/stream
+
+#EXTINF:-1, Alpha FM
+https://24283.live.streamtheworld.com/RADIO_ALPHAFM_ADP.aac
+
+#EXTINF:-1, Rádio Metropolitana
+https://ice.fabricahost.com.br/metropolitana985sp
+
+#EXTINF:-1, Sensation Web Radio
+https://srv3.braudio.com.br/7354
+
+#EXTINF:-1, Mix FM
+https://27443.live.streamtheworld.com/MIXFM_SAOPAULOAAC.aac
+
+#EXTINF:-1, PARTY VIBE RADIO POP 
+http://94.130.242.5:8024/stream 
+
+#EXTINF:-10, PARTY VIBE RADIO ALTERNATIVE ROCK 
+http://94.130.242.5:8032/stream 
+
+#EXTINF:-10, PARTY VIBE RADIO DRUM & BASS 
+http://94.130.242.5:8004/stream 
+
+#EXTINF:-1, PARTY VIBE RADIO JAZZ 
+http://94.130.242.5:8020/stream 
+
+#EXTINF:-1, PARTY VIBE RADIO RAP 
+http://94.130.242.5:8016/stream 
+
+#EXTINF:-1, PARTY VIBE RADIO TECHNO 
+http://94.130.242.5:8046/stream 
+
+#EXTINF:-1, PARTY VIBE RADIO DUBSTEP 
+http://94.130.242.5:8040/stream 
+
+#EXTINF:-1, PARTY VIBE RADIO AMBIENT 
+http://94.130.242.5:8056/stream 
+
+#EXTINF:-1, PARTY VIBE RADIO REGGAE 
+http://94.130.242.5:8000/stream 
+
+#EXTINF:-1, Punkrockers Radio 
+https://stream.punkrockers-radio.de:8443/prr.flac 
 
 #EXTINF:-1, RFM Lisboa FM
-#EXTGENRE: Brasil
 https://22673.live.streamtheworld.com/RFM.mp3
 
 #EXTINF:-1, Sertanejo FM
-#EXTGENRE: Brasil
 https://stream.zeno.fm/qcwuy1y3tm0uv
 
 #EXTINF:-1, IBIZA
-#EXTGENRE: Eletronic
 https://stream.aiir.com/ilduibssvzbtv
 
 #EXTINF:-1, Toca Tudo Mundial
-#EXTGENRE: Brasil
 https://servidor34.brlogic.com:8210/live
 
 #EXTINF:-1, Rock FM
-#EXTGENRE: Brasil
 https://rockfm-cope.flumotion.com/playlist.m3u8
 
 #EXTINF:-1, Estudio Kaza FM
-#EXTGENRE: Brasil
 https://stm.kazafm.com.br/Live
 
 #EXTINF:-1, Estudio Kaza flashback
-#EXTGENRE: Brasil
 https://flashback.kazafm.com.br/flashback
 
 #EXTINF:-1, Estudio Kaza Sertanejo
-#EXTGENRE: Brasil
 https://sertanejo.kazafm.com.br/sertanejo
 
 #EXTINF:-1, Estudio Kaza Louvores
-#EXTGENRE: Brasil
 https://louvor.kazafm.com.br/Louvores
 
 #EXTINF:-1, Estudio Kaza Pagode
-#EXTGENRE: Brasil
 https://pagode.kazafm.com.br/pagode
-
-#EXTINF:-1, 313.FM Detroit
-#EXTGENRE: electronic
-http://icecast.ofdoom.com:8000/burst.mp3
-
-
-#EXTINF:-1,9128.live
-#EXTGENRE: ambient, drone, field recordings, experimental, etc
-http://streams.radio.co:80/s0aa1e6f4a/listen
-
-#EXTINF:-1, A.M. ambient
-#EXTGENRE: bright and positive ambient music
-http://radio.stereoscenic.com/ama-h
-
 
 #EXTINF:-1, EDM RADIO | AH.FM
 http://nl.ah.fm:8000/live
 
 #EXTINF:-1,Ambient Sleeping Pill
-#EXTGENRE: ambient
 http://radio.stereoscenic.com/asp-h
-
-#EXTINF:-1, Bad Radio
-#EXTGENRE: phonk and trap
-https://s2.radio.co/s2b2b68744/listen
-
-#EXTINF:-1, BBC - Radio 1
-#EXTGENRE: youth contemporary
-http://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d96000.norewind.m3u8
-
-#EXTINF:-1, BBC - Radio 1Xtra
-http://as-hls-ww-live.akamaized.net/pool_92079267/live/ww/bbc_1xtra/bbc_1xtra.isml/bbc_1xtra-audio%3d96000.norewind.m3u8
-
-#EXTINF:-1, BBC - Radio 1Dance
-http://as-hls-ww-live.akamaized.net/pool_62063831/live/ww/bbc_radio_one_dance/bbc_radio_one_dance.isml/bbc_radio_one_dance-audio%3d96000.norewind.m3u8
-
-#EXTINF:-1, BBC - Radio 2
-#EXTGENRE: adult contemporary
-http://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio%3d96000.norewind.m3u8
-
-#EXTINF:-1, BBC - Radio 6 Music
-#EXTGENRE: alternative
-http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d96000.norewind.m3u8
-
-#EXTINF:-1, BBC World Service
-#EXTGENRE: international news and current affairs
-http://stream.live.vc.bbcmedia.co.uk/bbc_world_service
-
-#EXTINF:-1, Echoes of Bluemars, Cryosleep
-#EXTGENRE: ambient
-http://50.116.12.253:8000/cryosleep
-
-#EXTINF:-1, Echoes of Bluemars, Voices from Within
-#EXTGENRE: ambient
-http://50.116.12.253:8000/voicesfromwithin
-
-#EXTINF:-1, Echoes of Bluemars
-#EXTGENRE: ambient
-http://50.116.12.253:8000/bluemars
-
-#EXTINF:-1, Cashmere Radio
-#EXTGENRE: experimental
-https://cashmereradio.out.airtime.pro/cashmereradio_b
 
 #EXTINF:-1, Dandelion Radio
 http://stream.dandelionradio.com:9414/stream
 
 #EXTINF:-1, Dark Ambient Radio
-#EXTGENRE: electronic dark ambient
 http://s3.viastreaming.net:8835/
-
-#EXTINF:-1, Dial Radio
-https://cast.dialradio.live/stream.opus
-
-#EXTINF:-1, Dial Radio
-#EXTGENRE: electronic dark ambient
-https://cast.dialradio.live/stream.aac
-
-#EXTINF:-1, Dial Radio
-#EXTGENRE: electronic dark ambient
-https://cast.dialradio.live/stream.mp3
-
-#EXTINF:-1, Dogglounge
-#EXTGENRE: deep house
-http://dogglounge.com:8000
-
-#EXTINF:-1, Dub lab
-#EXTGENRE: ambient
-https://dublab.out.airtime.pro/dublab_a
 
 #EXTINF:-1,FIP
 http://direct.fipradio.fr/live/fip-midfi.mp3
@@ -176,63 +204,41 @@ http://radioperfecto.net-radio.fr/perfecto.mp3
 #EXTINF:-1,France Culture
 http://direct.franceculture.fr/live/franceculture-midfi.mp3
 
-#EXTINF:-1,France Inter
-http://direct.franceinter.fr/live/franceinter-midfi.mp3
+#EXTINF:-1, Jovem Pan FM
+https://stream.zeno.fm/c45wbq2us3buv
 
-#EXTINF:-1,France Musique
-http://direct.francemusique.fr/live/francemusique-midfi.mp3
+#EXTINF:-1, Transcontinental FM
+https://ice.fabricahost.com.br/transcontinentalsp48
 
-#EXTINF:-1,France Info
-https://stream.radiofrance.fr/franceinfo/franceinfo_hifi.m3u8
+#EXTINF:-1, Rádio BandNews FM
+https://27433.live.streamtheworld.com/BANDNEWSFM_SPAAC.aac
 
-#EXTINF:-1, Frisky Chill
-#EXTGENRE: electronic
-https://chill.friskyradio.com
+#EXTINF:-1, Rádio Bandeirantes AM
+https://24493.live.streamtheworld.com/RADIOBANDEIRANTESAAC.aac
 
-#EXTINF:-1, Frisky Deep
-#EXTGENRE: electronic
-https://deep.friskyradio.com
-
-#EXTINF:-1, Frisky
-#EXTGENRE: electronic
-https://stream.friskyradio.com
+#EXTINF:-1, Rádio Transamérica
+https://27433.live.streamtheworld.com/RT_SPAAC.aac
 
 #EXTINF:-1, Hirschmilch Chillout
-#EXTGENRE: electronic
 https://hirschmilch.de:7501/chillout.mp3
 
-
 #EXTINF:-1, Hirschmilch Electronic
-#EXTGENRE: electronic
 https://hirschmilch.de:7501/electronic.mp3
 
-
 #EXTINF:-1, Hirschmilch Organic-House
-#EXTGENRE: electronic
 https://hirschmilch.de:7501/organic-house.mp3
 
-
 #EXTINF:-1, Hirschmilch Prog-House
-#EXTGENRE: electronic
 https://hirschmilch.de:7501/prog-house.mp3
 
-
 #EXTINF:-1, Hirschmilch Progressive
-#EXTGENRE: electronic
 https://hirschmilch.de:7501/progressive.mp3
 
-
 #EXTINF:-1, Hirschmilch Psytrance
-#EXTGENRE: electronic
 https://hirschmilch.de:7501/psytrance.mp3
 
-
 #EXTINF:-1, Hirschmilch Techno
-#EXTGENRE: electronic
 https://hirschmilch.de:7501/techno.mp3
-
-#EXTINF:-1, KAFM Western Colorado Public Radio
-https://audio-edge-2a8hd.sfo.he.radiomast.io/10822f41-b0b3-4430-809f-9c22cf5c990f
 
 #EXTINF:-1, KAFM Western Colorado Public Radio
 http://peridot.streamguys.com:5280/kafm
@@ -243,26 +249,89 @@ http://live-mp3-128.kexp.org
 #EXTINF:-1, NASA Third Rock Radio
 http://rfcm.streamguys1.com/thirdrock-icy
 
-#EXTINF:-1, Nectarine
-#EXTGENRE: demoscene
-http://nectarine.ers35.net:8000/necta192.mp3
-
-#EXTINF:-1, Newtown Radio
-https://streaming.radio.co/s0d090ee43/listen
-
-#EXTINF:-1, NTS 1 London
-http://stream-relay-geo.ntslive.net/stream
-
-#EXTINF:-1, Radio Caroline
-http://78.129.202.10:8030/
-
-#EXTINF:-1, Radio Paradise - Global
-http://stream.radioparadise.com/global-192
-
-#EXTINF:-1, Sleepscapes Rain
-https://stream.willstare.com:8850/
-
 #EXTINF:-1, SomaFM - Deep Space One
-#EXTGENRE: deep ambient electronic, experimental and space music
 http://ice2.somafm.com/deepspaceone-128-aac
 
+#EXTINF:-1, Soma The In-Sound 
+http://ice4.somafm.com/insound-256-mp3 
+
+#EXTINF:-1,SomaFM - Soma Bossa Beyond 
+http://ice2.somafm.com/bossa-256-mp3 
+
+#EXTINF:-1,SomaFM - Soma Tiki Time 
+http://ice6.somafm.com/tikitime-256-mp3 
+
+#EXTINF:-1,SomaFM - Soma DEF CON Radio 
+http://ice2.somafm.com/defcon-256-mp3 
+
+#EXTINF:-1,SomaFM - Soma Synphaera Radio 
+http://ice6.somafm.com/synphaera-256-mp3 
+
+#EXTINF:-1,SomaFM - Soma Drone Zone 
+http://ice2.somafm.com/dronezone-256-mp3 
+
+#EXTINF:-1,SomaFM - SomaThe Dark Zone 
+http://ice2.somafm.com/darkzone-256-mp3 
+
+#EXTINF:-1,SomaFM - Soma Sonic Universe 
+http://ice6.somafm.com/sonicuniverse-256-mp3 
+
+#EXTINF:-1, SOMA FOLK 
+http://ice2.somafm.com/folkfwd-128-aac 
+
+#EXTINF:-1, Soma Groove Salad Flac HLS 
+https://hls.somafm.com/hls/groovesalad/FLAC/program.m3u8 
+
+#EXTINF:-1, Soma Groove Salad Flac HLS Unprocessed 
+https://hls.somafm.com/hls/gs-unprocessed/FLAC/program.m3u8 
+
+#EXTINF:-1, Soma Groove Salad 320k AAC Stereo 
+https://hls.somafm.com/hls/groovesalad/320k/program.m3u8 
+
+#EXTINF:-1, Soma Groove Salad 320k AAC Surround 
+https://hls.somafm.com/hls/gs-surround/program.m3u8 
+
+#EXTINF:-1, SOMA REGGAE 
+http://ice6.somafm.com/reggae-256-mp3 
+
+#EXTINF:-1, SOMA 70s 
+http://ice4.somafm.com/seventies-320-mp3 
+
+#EXTINF:-1, SOMA 80s 
+http://ice6.somafm.com/u80s-256-mp3 
+
+#EXTINF:-1, SOMA COUNTRY 
+http://ice2.somafm.com/bootliquor-320-mp3 
+
+#EXTINF:-1, SOMA LUSH 
+http://ice5.somafm.com/lush-128-aac 
+
+#EXTINF:-1, SOMA COVERS 
+http://ice4.somafm.com/covers-128-aac 
+
+#EXTINF:-1, SOMA INDIE 
+http://ice4.somafm.com/indiepop-128-aac 
+
+#EXTINF:-1, SOMA CELTIC 
+http://ice6.somafm.com/thistle-128-aac 
+
+#EXTINF:-1, SOMA DUB 
+http://ice1.somafm.com/dubstep-128-aac 
+
+#EXTINF:-1, SOMA Seven Inch Soul 
+http://ice4.somafm.com/7soul-128-aac 
+
+#EXTINF:-1, RP GLOBAL 
+http://stream.radioparadise.com/global-flacm 
+
+#EXTINF:-1, RP ROCK 
+http://stream.radioparadise.com/rock-flacm 
+
+#EXTINF:-1, RP MAIN 
+http://stream.radioparadise.com/flacm 
+
+#EXTINF:-1, Radio Paradise 2050 
+http://stream.radioparadise.com/radio2050-flacm 
+
+#EXTINF:-1, Radio Paradise Serenity 
+http://stream.radioparadise.com/serenity 
